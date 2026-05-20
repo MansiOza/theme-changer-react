@@ -1,0 +1,1 @@
+A React-based theme switcher using CSS variables that supports light/dark mode, accent colors, and persistent user preferences.
